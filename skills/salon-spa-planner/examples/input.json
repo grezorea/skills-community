@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "client_ref": "sample-client_ref",
+      "service": "sample-service",
+      "stylist": "sample-stylist",
+      "slot": "2026-12-23",
+      "rebook_rate": 10,
+      "chair_utilisation": 10,
+      "retail_attach": 10,
+      "notes": "booking review 3 items, watch overlap booking"
+    },
+    {
+      "client_ref": "sample-2",
+      "service": "sample-service",
+      "stylist": "sample-stylist",
+      "slot": "2026-12-23",
+      "rebook_rate": 10,
+      "chair_utilisation": 10,
+      "retail_attach": 10,
+      "notes": "booking review 3 items, watch overlap booking"
+    }
+  ],
+  "compare_records": [
+    {
+      "client_ref": "sample-client_ref",
+      "service": "sample-service",
+      "stylist": "sample-stylist",
+      "slot": "2026-12-23",
+      "rebook_rate": 10,
+      "chair_utilisation": 10,
+      "retail_attach": 10,
+      "notes": "booking review 3 items, watch overlap booking"
+    }
+  ]
+}

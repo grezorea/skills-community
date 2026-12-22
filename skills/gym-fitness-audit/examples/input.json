@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "member_ref": "sample-member_ref",
+      "plan": "sample-plan",
+      "last_visit": "sample-last_visit",
+      "status": "sample-status",
+      "churn_risk": 10,
+      "class_fill": 10,
+      "pt_uptake": 10,
+      "notes": "member review 3 items, watch lapsed member"
+    },
+    {
+      "member_ref": "sample-2",
+      "plan": "sample-plan",
+      "last_visit": "sample-last_visit",
+      "status": "sample-status",
+      "churn_risk": 10,
+      "class_fill": 10,
+      "pt_uptake": 10,
+      "notes": "member review 3 items, watch lapsed member"
+    }
+  ],
+  "compare_records": [
+    {
+      "member_ref": "sample-member_ref",
+      "plan": "sample-plan",
+      "last_visit": "sample-last_visit",
+      "status": "sample-status",
+      "churn_risk": 10,
+      "class_fill": 10,
+      "pt_uptake": 10,
+      "notes": "member review 3 items, watch lapsed member"
+    }
+  ]
+}

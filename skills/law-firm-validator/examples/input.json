@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "matter_ref": "sample-matter_ref",
+      "client": "sample-client",
+      "stage": "sample-stage",
+      "deadline": "sample-deadline",
+      "deadline_risk": 10,
+      "billable_hours": 10,
+      "wip_value": 10,
+      "notes": "matter review 3 items, watch missed limitation date"
+    },
+    {
+      "matter_ref": "sample-2",
+      "client": "sample-client",
+      "stage": "sample-stage",
+      "deadline": "sample-deadline",
+      "deadline_risk": 10,
+      "billable_hours": 10,
+      "wip_value": 10,
+      "notes": "matter review 3 items, watch missed limitation date"
+    }
+  ],
+  "compare_records": [
+    {
+      "matter_ref": "sample-matter_ref",
+      "client": "sample-client",
+      "stage": "sample-stage",
+      "deadline": "sample-deadline",
+      "deadline_risk": 10,
+      "billable_hours": 10,
+      "wip_value": 10,
+      "notes": "matter review 3 items, watch missed limitation date"
+    }
+  ]
+}

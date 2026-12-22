@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "guest_ref": "sample-guest_ref",
+      "party_size": "sample-party_size",
+      "slot": "2026-12-23",
+      "confirmed": "sample-confirmed",
+      "cover_rate": 10,
+      "no_show_rate": 10,
+      "avg_ticket": 10,
+      "notes": "reservation review 3 items, watch double booking"
+    },
+    {
+      "guest_ref": "sample-2",
+      "party_size": "sample-party_size",
+      "slot": "2026-12-23",
+      "confirmed": "sample-confirmed",
+      "cover_rate": 10,
+      "no_show_rate": 10,
+      "avg_ticket": 10,
+      "notes": "reservation review 3 items, watch double booking"
+    }
+  ],
+  "compare_records": [
+    {
+      "guest_ref": "sample-guest_ref",
+      "party_size": "sample-party_size",
+      "slot": "2026-12-23",
+      "confirmed": "sample-confirmed",
+      "cover_rate": 10,
+      "no_show_rate": 10,
+      "avg_ticket": 10,
+      "notes": "reservation review 3 items, watch double booking"
+    }
+  ]
+}

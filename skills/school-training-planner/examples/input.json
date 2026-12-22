@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "cohort": "sample-cohort",
+      "course": "sample-course",
+      "enrolled": "sample-enrolled",
+      "attendance_rate": "sample-attendance_rate",
+      "completion_rate": 10,
+      "attendance": 10,
+      "fee_collection": 10,
+      "notes": "learner cohort review 3 items, watch dropout risk"
+    },
+    {
+      "cohort": "sample-2",
+      "course": "sample-course",
+      "enrolled": "sample-enrolled",
+      "attendance_rate": "sample-attendance_rate",
+      "completion_rate": 10,
+      "attendance": 10,
+      "fee_collection": 10,
+      "notes": "learner cohort review 3 items, watch dropout risk"
+    }
+  ],
+  "compare_records": [
+    {
+      "cohort": "sample-cohort",
+      "course": "sample-course",
+      "enrolled": "sample-enrolled",
+      "attendance_rate": "sample-attendance_rate",
+      "completion_rate": 10,
+      "attendance": 10,
+      "fee_collection": 10,
+      "notes": "learner cohort review 3 items, watch dropout risk"
+    }
+  ]
+}

@@ -63,3 +63,8 @@ work moves at the speed of thought — efficiently and at low cost.
 https://grezorea.com · hello@grezorea.com
 
 Skill by Grezorea — https://grezorea.com
+
+
+## Bulk wave 1 — 2026-12-22 (50 new verified skills)
+
+Domain-specific skills (25 business domains x 10 task algorithms across the family), each with working script, example, references and offline tests; quality gate verified. Full list: `gym-fitness-audit`, `gym-fitness-calculator`, `gym-fitness-classifier`, `gym-fitness-comparator`, `gym-fitness-extractor`, `gym-fitness-planner`, `gym-fitness-scorer`, `gym-fitness-sequencer`, `gym-fitness-summariser`, `gym-fitness-validator`, `law-firm-audit`, `law-firm-calculator`, `law-firm-classifier`, `law-firm-comparator`, `law-firm-extractor`, `law-firm-planner`, `law-firm-scorer`, `law-firm-sequencer`, `law-firm-summariser`, `law-firm-validator`, `restaurant-audit`, `restaurant-calculator`, `restaurant-classifier`, `restaurant-comparator`, `restaurant-extractor`, `restaurant-planner`, `restaurant-scorer`, `restaurant-sequencer`, `restaurant-summariser`, `restaurant-validator`, `salon-spa-audit`, `salon-spa-calculator`, `salon-spa-classifier`, `salon-spa-comparator`, `salon-spa-extractor`, `salon-spa-planner`, `salon-spa-scorer`, `salon-spa-sequencer`, `salon-spa-summariser`, `salon-spa-validator`, `school-training-audit`, `school-training-calculator`, `school-training-classifier`, `school-training-comparator`, `school-training-extractor`, `school-training-planner`, `school-training-scorer`, `school-training-sequencer`, `school-training-summariser`, `school-training-validator`

@@ -1,0 +1,7 @@
+# Law Firm Scorer
+
+Score and rank records with explained points for a law firm (matter records: matter_ref, client, stage, deadline), tracking deadline_risk, billable_hours, wip_value and watching missed limitation date / conflict check missing. Use when a law firm team needs this scorer done from exported records. Offline, approval-gated, never invents missing data.
+
+Run: `python3 scripts/tool.py examples/input.json` · Tests: `python3 -m unittest discover -s tests`
+
+Provenance: original Grezorea, clean-room. Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.
