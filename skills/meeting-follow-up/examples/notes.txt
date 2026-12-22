@@ -1,0 +1,12 @@
+Title: Website kickoff
+Date: 2026-12-22
+Attendees: Huraiz, Sara, Ahmed
+
+We talked through the homepage structure and timelines.
+Decision: Launch the new homepage in January.
+Decision: Sara owns content, Ahmed owns hosting.
+Action: @Sara send the sitemap by 2026-12-29
+TODO: @Ahmed check hosting access
+- [ ] Prepare the quotation draft (@Huraiz, due: 2026-12-30)
+- [ ] Book the photography session
+Question: Who gives final copy approval?

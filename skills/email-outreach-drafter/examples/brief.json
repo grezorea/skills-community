@@ -1,0 +1,7 @@
+{
+  "sender_name": "Huraiz",
+  "sender_company": "Grezorea",
+  "subject": "AI automation pilot for {company}",
+  "body": "Hi {first_name},\n\nI noticed {company} is growing its online store. Grezorea implements AI across a company's systems and workflows - for example order-to-delivery automation - so work moves faster at lower cost.\n\nOpen to a short call next week to see whether a small paid pilot makes sense? If it is not relevant, no problem at all.\n\nBest regards,\n{sender_name}\n{sender_company}",
+  "opt_out": "If you would rather not hear from me, reply 'unsubscribe' and I will not contact you again."
+}
