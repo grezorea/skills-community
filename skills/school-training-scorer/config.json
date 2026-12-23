@@ -1,0 +1,33 @@
+{
+  "skill": "school-training-scorer",
+  "domain": "school and training institute",
+  "algorithm": "score",
+  "thresholds": {
+    "attendance_watch": 0.75,
+    "attendance_breach": 0.6,
+    "fee_overdue_watch_days": 7,
+    "fee_overdue_breach_days": 30,
+    "score_watch": 50,
+    "score_breach": 40
+  },
+  "weights": {
+    "completeness": 45,
+    "metrics": 40,
+    "risk": 15
+  },
+  "required": [
+    "student_id",
+    "course",
+    "batch",
+    "fee_status"
+  ],
+  "metrics": [
+    "attendance_rate",
+    "fee_overdue_days",
+    "assessment_score"
+  ],
+  "risks": [
+    "fee defaulter",
+    "dropout risk"
+  ]
+}

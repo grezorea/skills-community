@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "student_id": "STU-EDGE",
+      "course": "",
+      "batch": "??",
+      "fee_status": "later",
+      "attendance_rate": "regular",
+      "fee_overdue_days": null,
+      "assessment_score": [],
+      "notes": "vague export"
+    },
+    {
+      "course": "web-development",
+      "batch": "WD-2026-A",
+      "fee_status": "paid",
+      "attendance_rate": 0.4,
+      "fee_overdue_days": 20,
+      "assessment_score": 25
+    },
+    "not-an-object",
+    {
+      "student_id": "STU-5001",
+      "course": "web-development",
+      "batch": "WD-2026-A",
+      "fee_status": "paid",
+      "attendance_rate": 0.92,
+      "fee_overdue_days": 0,
+      "assessment_score": 84
+    },
+    {
+      "student_id": "STU-5001",
+      "course": "web-development",
+      "batch": "WD-2026-A",
+      "fee_status": "paid",
+      "attendance_rate": 0.92,
+      "fee_overdue_days": 0,
+      "assessment_score": 84
+    }
+  ],
+  "compare_records": []
+}

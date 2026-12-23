@@ -1,36 +1,54 @@
 {
   "records": [
     {
-      "cohort": "sample-cohort",
-      "course": "sample-course",
-      "enrolled": "sample-enrolled",
-      "attendance_rate": "sample-attendance_rate",
-      "completion_rate": 10,
-      "attendance": 10,
-      "fee_collection": 10,
-      "notes": "learner cohort review 3 items, watch dropout risk"
+      "student_id": "STU-5001",
+      "course": "web-development",
+      "batch": "WD-2026-A",
+      "fee_status": "paid",
+      "attendance_rate": 0.92,
+      "fee_overdue_days": 0,
+      "assessment_score": 84,
+      "notes": "module 4 passed, 92% attendance"
     },
     {
-      "cohort": "sample-2",
-      "course": "sample-course",
-      "enrolled": "sample-enrolled",
-      "attendance_rate": "sample-attendance_rate",
-      "completion_rate": 10,
-      "attendance": 10,
-      "fee_collection": 10,
-      "notes": "learner cohort review 3 items, watch dropout risk"
+      "student_id": "STU-5002",
+      "course": "data-analytics",
+      "batch": "DA-2026-B",
+      "fee_status": "pending",
+      "attendance_rate": 0.48,
+      "fee_overdue_days": 45,
+      "assessment_score": 32,
+      "notes": "fee defaulter list, dropout risk flagged"
+    },
+    {
+      "student_id": "STU-5003",
+      "course": "english-speaking",
+      "batch": "ES-2026-A",
+      "fee_status": "partial",
+      "attendance_rate": 0.7,
+      "fee_overdue_days": 10,
+      "assessment_score": 47,
+      "notes": "second instalment due, remedial class offered"
     }
   ],
   "compare_records": [
     {
-      "cohort": "sample-cohort",
-      "course": "sample-course",
-      "enrolled": "sample-enrolled",
-      "attendance_rate": "sample-attendance_rate",
-      "completion_rate": 10,
-      "attendance": 10,
-      "fee_collection": 10,
-      "notes": "learner cohort review 3 items, watch dropout risk"
+      "student_id": "STU-5001",
+      "course": "web-development",
+      "batch": "WD-2026-A",
+      "fee_status": "paid",
+      "attendance_rate": 0.9,
+      "fee_overdue_days": 0,
+      "assessment_score": 80
+    },
+    {
+      "student_id": "STU-5004",
+      "course": "graphic-design",
+      "batch": "GD-2026-A",
+      "fee_status": "paid",
+      "attendance_rate": 0.88,
+      "fee_overdue_days": 0,
+      "assessment_score": 76
     }
   ]
 }
