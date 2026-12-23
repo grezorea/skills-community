@@ -1,0 +1,32 @@
+{
+  "skill": "law-firm-scorer",
+  "domain": "law firm",
+  "algorithm": "score",
+  "thresholds": {
+    "deadline_watch_days": 14,
+    "deadline_breach_days": 3,
+    "unbilled_watch_hours": 20,
+    "unbilled_breach_hours": 50,
+    "documents_pending_watch": 3
+  },
+  "weights": {
+    "completeness": 45,
+    "metrics": 40,
+    "risk": 15
+  },
+  "required": [
+    "matter_id",
+    "client",
+    "matter_type",
+    "next_deadline"
+  ],
+  "metrics": [
+    "days_to_deadline",
+    "unbilled_hours",
+    "documents_pending"
+  ],
+  "risks": [
+    "limitation period",
+    "conflict of interest"
+  ]
+}

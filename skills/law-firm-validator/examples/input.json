@@ -1,36 +1,59 @@
 {
   "records": [
     {
-      "matter_ref": "sample-matter_ref",
-      "client": "sample-client",
-      "stage": "sample-stage",
-      "deadline": "sample-deadline",
-      "deadline_risk": 10,
-      "billable_hours": 10,
-      "wip_value": 10,
-      "notes": "matter review 3 items, watch missed limitation date"
+      "matter_id": "MAT-2001",
+      "client": "acme-traders",
+      "matter_type": "corporate",
+      "next_deadline": "2027-02-10",
+      "responsible": "partner-a",
+      "days_to_deadline": 49,
+      "unbilled_hours": 6,
+      "documents_pending": 1,
+      "notes": "board resolutions drafted, 6 hours to bill"
     },
     {
-      "matter_ref": "sample-2",
-      "client": "sample-client",
-      "stage": "sample-stage",
-      "deadline": "sample-deadline",
-      "deadline_risk": 10,
-      "billable_hours": 10,
-      "wip_value": 10,
-      "notes": "matter review 3 items, watch missed limitation date"
+      "matter_id": "MAT-2002",
+      "client": "beta-estate",
+      "matter_type": "property",
+      "next_deadline": "2026-12-24",
+      "responsible": "",
+      "days_to_deadline": 1,
+      "unbilled_hours": 64,
+      "documents_pending": 7,
+      "notes": "limitation period close, conflict of interest check pending"
+    },
+    {
+      "matter_id": "MAT-2003",
+      "client": "gamma-foods",
+      "matter_type": "tax",
+      "next_deadline": "2027-01-05",
+      "responsible": "associate-b",
+      "days_to_deadline": 13,
+      "unbilled_hours": 24,
+      "documents_pending": 2,
+      "notes": "appeal bundle in preparation"
     }
   ],
   "compare_records": [
     {
-      "matter_ref": "sample-matter_ref",
-      "client": "sample-client",
-      "stage": "sample-stage",
-      "deadline": "sample-deadline",
-      "deadline_risk": 10,
-      "billable_hours": 10,
-      "wip_value": 10,
-      "notes": "matter review 3 items, watch missed limitation date"
+      "matter_id": "MAT-2001",
+      "client": "acme-traders",
+      "matter_type": "corporate",
+      "next_deadline": "2027-02-10",
+      "responsible": "partner-a",
+      "days_to_deadline": 56,
+      "unbilled_hours": 4,
+      "documents_pending": 2
+    },
+    {
+      "matter_id": "MAT-2004",
+      "client": "delta-clinic",
+      "matter_type": "employment",
+      "next_deadline": "2027-01-20",
+      "responsible": "associate-c",
+      "days_to_deadline": 28,
+      "unbilled_hours": 3,
+      "documents_pending": 0
     }
   ]
 }

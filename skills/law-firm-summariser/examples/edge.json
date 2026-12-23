@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "matter_id": "MAT-EDGE",
+      "client": "",
+      "matter_type": "misc",
+      "next_deadline": "next week",
+      "days_to_deadline": "soon",
+      "unbilled_hours": null,
+      "documents_pending": [],
+      "notes": "vague export"
+    },
+    {
+      "client": "orphan-client",
+      "matter_type": "civil",
+      "next_deadline": "2026-12-20",
+      "days_to_deadline": -3,
+      "unbilled_hours": 90,
+      "documents_pending": 9
+    },
+    "not-an-object",
+    {
+      "matter_id": "MAT-2001",
+      "client": "acme-traders",
+      "matter_type": "corporate",
+      "next_deadline": "2027-02-10",
+      "responsible": "partner-a",
+      "days_to_deadline": 49,
+      "unbilled_hours": 6,
+      "documents_pending": 1
+    },
+    {
+      "matter_id": "MAT-2001",
+      "client": "acme-traders",
+      "matter_type": "corporate",
+      "next_deadline": "2027-02-10",
+      "responsible": "partner-a",
+      "days_to_deadline": 49,
+      "unbilled_hours": 6,
+      "documents_pending": 1
+    }
+  ],
+  "compare_records": []
+}
