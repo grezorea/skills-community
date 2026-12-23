@@ -1,0 +1,32 @@
+{
+  "skill": "gym-fitness-planner",
+  "domain": "gym and fitness studio",
+  "algorithm": "plan",
+  "thresholds": {
+    "days_since_visit_watch": 14,
+    "days_since_visit_breach": 30,
+    "overdue_watch_days": 3,
+    "overdue_breach_days": 15,
+    "attendance_floor": 0.25
+  },
+  "weights": {
+    "completeness": 30,
+    "metrics": 30,
+    "risk": 40
+  },
+  "required": [
+    "member_id",
+    "plan",
+    "start_date",
+    "status"
+  ],
+  "metrics": [
+    "attendance_rate",
+    "days_since_visit",
+    "payment_overdue_days"
+  ],
+  "risks": [
+    "payment failed",
+    "injury reported"
+  ]
+}

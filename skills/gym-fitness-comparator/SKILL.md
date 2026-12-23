@@ -1,25 +1,57 @@
 ---
 name: gym-fitness-comparator
-description: Compare two record sets and explain differences for a gym and fitness studio (member records: member_ref, plan, last_visit, status), tracking churn_risk, class_fill, pt_uptake and watching lapsed member / failed payment. Use when a gym and fitness studio team needs this comparator done from exported records. Offline, approval-gated, never invents missing data.
+description: Gym And Fitness Studio Comparator — compare two record sets and explain differences for a gym and fitness studio (member membership records: member_id, plan, start_date, status), tracking attendance_rate, days_since_visit, payment_overdue_days and watching payment failed / injury reported. Use when a gym and fitness studio team needs this compare done from exported records with explained, approval-gated output. Offline, stdlib only, never invents missing data.
 ---
 
 # Gym And Fitness Studio Comparator
 
-## Workflow
-1. Confirm the export source and lawful basis; required fields: member_ref, plan, last_visit, status.
-2. Run `python3 scripts/tool.py examples/input.json` on the real export (same JSON shape).
-3. Review output with a human: every finding/score/plan step is explained; missing stays blank.
-4. Approve next actions explicitly — this skill never sends, publishes or spends by itself.
-5. Feed outcomes back (replies, corrections, opt-outs) before the next run.
+A member who stops visiting churns at renewal; overdue payment on an active plan means access and revenue disagree. This skill compare two record sets and explain differences: key-based added/removed/changed with field-level diffs.
 
-## Domain rules
-- Entity: member. Metrics: churn_risk, class_fill, pt_uptake.
-- Risks watched: lapsed member; failed payment.
-- Detail: [references/method.md](references/method.md).
+## When to use
+- You have an export of member membership records (JSON list, or
+  `{"records": [...], "compare_records": [...]}`) and need a compare a human
+  can review line by line before acting.
+- Do not use it to send, publish, charge or message anyone: output is a
+  review artefact, and every external step needs explicit human approval.
+
+## Workflow
+1. Confirm the export source and lawful basis. Required fields:
+   member_id, plan, start_date, status. Metrics read when present:
+   attendance_rate, days_since_visit, payment_overdue_days.
+2. Run `python3 scripts/tool.py examples/input.json` to see the shape, then
+   run it on the real export (same JSON shape). Edge behaviour:
+   `examples/edge.json`.
+3. Review with a human: severities/scores/buckets are explained from the
+   gym and fitness studio rules in `scripts/domain.py`; missing stays blank.
+4. Approve next actions explicitly. Feed outcomes (corrections, replies,
+   opt-outs) back before the next run so thresholds stay honest.
+
+## Domain rules (gym and fitness studio)
+- `status_vocabulary`: status must be active/frozen/expired/cancelled.
+- `plan_vocabulary`: plan must be trial/monthly/quarterly/annual.
+- `overdue_active`: active membership with payment overdue beyond breach days is blocked until paid or frozen.
+- `visit_gap`: days since last visit over breach signals churn risk for active members.
+- `attendance_floor`: attendance rate below floor on an active plan needs a retention touch.
+- `frozen_attendance`: frozen membership still recording visits is an access-control inconsistency.
+- `start_date_format`: start_date must be YYYY-MM-DD so renewals sort.
+- Thresholds live in `config.json` / `scripts/domain.py` (`THRESHOLDS`);
+  tune them per business, then re-run the tests.
+- Method detail: [references/method.md](references/method.md);
+  field definitions: [references/field-guide.md](references/field-guide.md).
+
+## Failure modes
+- Non-object rows, wrong types and blank fields are reported per record,
+  never crashed on and never silently repaired.
+- Invalid JSON or a wrong top-level shape exits with code 2 and an error.
+- Duplicate `member_id` values are surfaced, because they double-count.
+- Rates given as percents (>1) are normalised where the domain pack says so;
+  ambiguous values stay visible in the output for a human to judge.
 
 ## Guardrails
 - No invented facts, prices, clients or metrics. No secrets/payment data.
 - Personal data stays local; external actions need human approval.
+- Quality gate: 8+ files, 300+ lines, domain pack + engine modules,
+  normal/edge examples, normal/edge/invalid tests — see README.
 
 ## License
 Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.

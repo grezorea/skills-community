@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "member_id": "MEM-EDGE",
+      "plan": "weekly-ish",
+      "start_date": "Dec 2026",
+      "status": "paused?",
+      "attendance_rate": "often",
+      "days_since_visit": -3,
+      "payment_overdue_days": null,
+      "notes": "unknown plan exported"
+    },
+    {
+      "plan": "monthly",
+      "start_date": "2026-12-01",
+      "status": "frozen",
+      "attendance_rate": 0.6,
+      "days_since_visit": 0,
+      "payment_overdue_days": 40
+    },
+    "not-an-object",
+    {
+      "member_id": "MEM-1001",
+      "plan": "annual",
+      "start_date": "2026-09-01",
+      "status": "active",
+      "attendance_rate": 0.72,
+      "days_since_visit": 2,
+      "payment_overdue_days": 0
+    },
+    {
+      "member_id": "MEM-1001",
+      "plan": "annual",
+      "start_date": "2026-09-01",
+      "status": "active",
+      "attendance_rate": 0.72,
+      "days_since_visit": 2,
+      "payment_overdue_days": 0
+    }
+  ],
+  "compare_records": []
+}

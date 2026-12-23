@@ -1,36 +1,54 @@
 {
   "records": [
     {
-      "member_ref": "sample-member_ref",
-      "plan": "sample-plan",
-      "last_visit": "sample-last_visit",
-      "status": "sample-status",
-      "churn_risk": 10,
-      "class_fill": 10,
-      "pt_uptake": 10,
-      "notes": "member review 3 items, watch lapsed member"
+      "member_id": "MEM-1001",
+      "plan": "annual",
+      "start_date": "2026-09-01",
+      "status": "active",
+      "attendance_rate": 0.72,
+      "days_since_visit": 2,
+      "payment_overdue_days": 0,
+      "notes": "12 visits this month, PT session booked"
     },
     {
-      "member_ref": "sample-2",
-      "plan": "sample-plan",
-      "last_visit": "sample-last_visit",
-      "status": "sample-status",
-      "churn_risk": 10,
-      "class_fill": 10,
-      "pt_uptake": 10,
-      "notes": "member review 3 items, watch lapsed member"
+      "member_id": "MEM-1002",
+      "plan": "monthly",
+      "start_date": "2026-11-15",
+      "status": "active",
+      "attendance_rate": 0.08,
+      "days_since_visit": 41,
+      "payment_overdue_days": 22,
+      "notes": "payment failed twice, injury reported last visit"
+    },
+    {
+      "member_id": "MEM-1003",
+      "plan": "quarterly",
+      "start_date": "2026-10-01",
+      "status": "active",
+      "attendance_rate": 0.45,
+      "days_since_visit": 9,
+      "payment_overdue_days": 5,
+      "notes": "renewal reminder sent 2026-12-20"
     }
   ],
   "compare_records": [
     {
-      "member_ref": "sample-member_ref",
-      "plan": "sample-plan",
-      "last_visit": "sample-last_visit",
-      "status": "sample-status",
-      "churn_risk": 10,
-      "class_fill": 10,
-      "pt_uptake": 10,
-      "notes": "member review 3 items, watch lapsed member"
+      "member_id": "MEM-1001",
+      "plan": "annual",
+      "start_date": "2026-09-01",
+      "status": "active",
+      "attendance_rate": 0.68,
+      "days_since_visit": 4,
+      "payment_overdue_days": 0
+    },
+    {
+      "member_id": "MEM-1004",
+      "plan": "trial",
+      "start_date": "2026-12-18",
+      "status": "active",
+      "attendance_rate": 0.5,
+      "days_since_visit": 1,
+      "payment_overdue_days": 0
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "skill": "gym-fitness-calculator",
+  "domain": "gym and fitness studio",
+  "algorithm": "calculate",
+  "thresholds": {
+    "days_since_visit_watch": 14,
+    "days_since_visit_breach": 30,
+    "overdue_watch_days": 3,
+    "overdue_breach_days": 15,
+    "attendance_floor": 0.25
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "member_id",
+    "plan",
+    "start_date",
+    "status"
+  ],
+  "metrics": [
+    "attendance_rate",
+    "days_since_visit",
+    "payment_overdue_days"
+  ],
+  "risks": [
+    "payment failed",
+    "injury reported"
+  ]
+}
