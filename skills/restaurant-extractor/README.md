@@ -1,7 +1,59 @@
 # Restaurant Extractor
 
-Extract structured fields from free-text notes for a restaurant (reservation records: guest_ref, party_size, slot, confirmed), tracking cover_rate, no_show_rate, avg_ticket and watching double booking / allergen note missing. Use when a restaurant team needs this extractor done from exported records. Offline, approval-gated, never invents missing data.
+Extract structured fields from free-text notes for a restaurant, from exported table booking
+records. Covers are perishable: no-shows and slow table turns waste the service, and food-cost drift eats margin plate by plate. Output: amounts, dates, counts and risk phrases pulled from notes, with reasons a human can audit.
 
-Run: `python3 scripts/tool.py examples/input.json` · Tests: `python3 -m unittest discover -s tests`
+## Purpose
+Turn a raw table booking export into a decision-ready extract without
+inventing data: completeness, restaurant domain rules and risk phrases
+(allergy not recorded; double booking) are checked explicitly, and anything missing is
+reported as missing.
 
-Provenance: original Grezorea, clean-room. Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.
+## Inputs
+JSON file: a list of records, or `{"records": [...],
+"compare_records": [...]}` (compare set used by the comparator).
+Required per record: `booking_id`, `party_size`, `booking_at`, `status`.
+Metrics read when present: `no_show_rate`, `table_turn_minutes`, `food_cost_rate`.
+Optional: `notes` (free text), `owner`. See `references/field-guide.md`.
+
+## Run
+```bash
+python3 scripts/tool.py examples/input.json
+python3 scripts/tool.py examples/edge.json --out result.json
+python3 -m unittest discover -s tests -v
+```
+
+## Output
+Structured JSON: skill/domain/entity, records_in, the extract result with
+per-record reasons, duplicate `booking_id` keys where relevant, and the
+guardrails. Exit code 2 with a clear error on invalid JSON/shape.
+
+## Domain checks
+- `status_vocabulary` — status must be booked/confirmed/seated/completed/cancelled/no-show
+- `party_size_sanity` — party_size must be a positive whole number; large parties need a deposit/confirmation rule
+- `booking_time_format` — booking_at must be an ISO date/datetime so the diary sorts
+- `no_show_pressure` — no_show_rate above breach means confirmation/deposit policy is failing
+- `table_turn` — table turn beyond breach minutes blocks the next seating
+- `food_cost` — food cost rate above breach means menu pricing or waste is out of control
+- `allergy_flag` — notes mentioning allergy without allergy recorded is a safety block
+
+## Example
+`examples/input.json` holds three realistic table booking records (clean,
+watch and blocked) plus a compare set; `examples/edge.json` holds missing
+fields, wrong types, an unknown vocabulary value, a non-object row and a
+duplicate key. Run both before trusting the skill on real data.
+
+## Limitations
+- Rules encode common restaurant practice, not your firm's policy:
+  tune `config.json` thresholds and re-run tests before production use.
+- Risk-phrase detection is literal text matching, not judgement.
+- It never sends, publishes, charges or messages; approval stays human.
+
+## Layout
+`SKILL.md` (agent instructions), `scripts/tool.py` (CLI),
+`scripts/domain.py` (restaurant rule pack), `scripts/engine.py`
+(extract logic), `references/` (method + field guide), `examples/`
+(normal + edge), `tests/` (normal/edge/invalid), `config.json` (thresholds).
+
+## License
+Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.

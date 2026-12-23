@@ -1,0 +1,34 @@
+{
+  "skill": "restaurant-audit",
+  "domain": "restaurant",
+  "algorithm": "audit",
+  "thresholds": {
+    "no_show_watch": 0.08,
+    "no_show_breach": 0.15,
+    "turn_watch_minutes": 105,
+    "turn_breach_minutes": 150,
+    "food_cost_watch": 0.32,
+    "food_cost_breach": 0.4,
+    "large_party": 10
+  },
+  "weights": {
+    "completeness": 40,
+    "metrics": 35,
+    "risk": 25
+  },
+  "required": [
+    "booking_id",
+    "party_size",
+    "booking_at",
+    "status"
+  ],
+  "metrics": [
+    "no_show_rate",
+    "table_turn_minutes",
+    "food_cost_rate"
+  ],
+  "risks": [
+    "allergy not recorded",
+    "double booking"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "booking_id": "BKG-EDGE",
+      "party_size": 0,
+      "booking_at": "Friday night",
+      "status": "maybe",
+      "no_show_rate": "high",
+      "table_turn_minutes": -10,
+      "food_cost_rate": null,
+      "notes": "unknown status exported"
+    },
+    {
+      "party_size": 2.5,
+      "booking_at": "2026-12-25T19:00",
+      "status": "seated",
+      "no_show_rate": 25,
+      "table_turn_minutes": 200,
+      "food_cost_rate": 55
+    },
+    "not-an-object",
+    {
+      "booking_id": "BKG-3001",
+      "party_size": 4,
+      "booking_at": "2026-12-24T19:30",
+      "status": "confirmed",
+      "no_show_rate": 0.03,
+      "table_turn_minutes": 85,
+      "food_cost_rate": 0.28
+    },
+    {
+      "booking_id": "BKG-3001",
+      "party_size": 4,
+      "booking_at": "2026-12-24T19:30",
+      "status": "confirmed",
+      "no_show_rate": 0.03,
+      "table_turn_minutes": 85,
+      "food_cost_rate": 0.28
+    }
+  ],
+  "compare_records": []
+}

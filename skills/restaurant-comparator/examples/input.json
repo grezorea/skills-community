@@ -1,36 +1,55 @@
 {
   "records": [
     {
-      "guest_ref": "sample-guest_ref",
-      "party_size": "sample-party_size",
-      "slot": "2026-12-23",
-      "confirmed": "sample-confirmed",
-      "cover_rate": 10,
-      "no_show_rate": 10,
-      "avg_ticket": 10,
-      "notes": "reservation review 3 items, watch double booking"
+      "booking_id": "BKG-3001",
+      "party_size": 4,
+      "booking_at": "2026-12-24T19:30",
+      "status": "confirmed",
+      "no_show_rate": 0.03,
+      "table_turn_minutes": 85,
+      "food_cost_rate": 0.28,
+      "notes": "window table, 4 covers"
     },
     {
-      "guest_ref": "sample-2",
-      "party_size": "sample-party_size",
-      "slot": "2026-12-23",
-      "confirmed": "sample-confirmed",
-      "cover_rate": 10,
-      "no_show_rate": 10,
-      "avg_ticket": 10,
-      "notes": "reservation review 3 items, watch double booking"
+      "booking_id": "BKG-3002",
+      "party_size": 12,
+      "booking_at": "2026-12-24T20:00",
+      "status": "booked",
+      "no_show_rate": 0.21,
+      "table_turn_minutes": 165,
+      "food_cost_rate": 0.44,
+      "notes": "allergy not recorded for one guest, double booking suspected"
+    },
+    {
+      "booking_id": "BKG-3003",
+      "party_size": 2,
+      "booking_at": "2026-12-24T21:00",
+      "status": "seated",
+      "allergy": "peanut",
+      "no_show_rate": 0.1,
+      "table_turn_minutes": 118,
+      "food_cost_rate": 0.35,
+      "notes": "peanut allergy flagged to kitchen"
     }
   ],
   "compare_records": [
     {
-      "guest_ref": "sample-guest_ref",
-      "party_size": "sample-party_size",
-      "slot": "2026-12-23",
-      "confirmed": "sample-confirmed",
-      "cover_rate": 10,
-      "no_show_rate": 10,
-      "avg_ticket": 10,
-      "notes": "reservation review 3 items, watch double booking"
+      "booking_id": "BKG-3001",
+      "party_size": 4,
+      "booking_at": "2026-12-24T19:30",
+      "status": "booked",
+      "no_show_rate": 0.03,
+      "table_turn_minutes": 80,
+      "food_cost_rate": 0.27
+    },
+    {
+      "booking_id": "BKG-3004",
+      "party_size": 6,
+      "booking_at": "2026-12-24T18:30",
+      "status": "confirmed",
+      "no_show_rate": 0.02,
+      "table_turn_minutes": 90,
+      "food_cost_rate": 0.29
     }
   ]
 }
