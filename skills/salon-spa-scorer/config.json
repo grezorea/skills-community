@@ -1,0 +1,32 @@
+{
+  "skill": "salon-spa-scorer",
+  "domain": "salon and spa",
+  "algorithm": "score",
+  "thresholds": {
+    "no_show_watch": 0.1,
+    "no_show_breach": 0.2,
+    "utilisation_floor": 0.45,
+    "utilisation_ceiling": 0.95,
+    "rebook_floor": 0.3
+  },
+  "weights": {
+    "completeness": 45,
+    "metrics": 40,
+    "risk": 15
+  },
+  "required": [
+    "appointment_id",
+    "service",
+    "appointment_at",
+    "status"
+  ],
+  "metrics": [
+    "no_show_rate",
+    "chair_utilisation",
+    "rebook_rate"
+  ],
+  "risks": [
+    "patch test missing",
+    "double booking"
+  ]
+}

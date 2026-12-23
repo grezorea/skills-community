@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "appointment_id": "APT-EDGE",
+      "service": "makeover-ish",
+      "appointment_at": "tomorrow",
+      "status": "pending?",
+      "no_show_rate": "high",
+      "chair_utilisation": null,
+      "rebook_rate": -1,
+      "notes": "unknown service exported"
+    },
+    {
+      "service": "colour",
+      "appointment_at": "2026-12-25T10:00",
+      "status": "confirmed",
+      "no_show_rate": 30,
+      "chair_utilisation": 120,
+      "rebook_rate": 10
+    },
+    "not-an-object",
+    {
+      "appointment_id": "APT-4001",
+      "service": "haircut",
+      "appointment_at": "2026-12-24T11:00",
+      "status": "confirmed",
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.72,
+      "rebook_rate": 0.55
+    },
+    {
+      "appointment_id": "APT-4001",
+      "service": "haircut",
+      "appointment_at": "2026-12-24T11:00",
+      "status": "confirmed",
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.72,
+      "rebook_rate": 0.55
+    }
+  ],
+  "compare_records": []
+}

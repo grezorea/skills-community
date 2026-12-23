@@ -1,36 +1,54 @@
 {
   "records": [
     {
-      "client_ref": "sample-client_ref",
-      "service": "sample-service",
-      "stylist": "sample-stylist",
-      "slot": "2026-12-23",
-      "rebook_rate": 10,
-      "chair_utilisation": 10,
-      "retail_attach": 10,
-      "notes": "booking review 3 items, watch overlap booking"
+      "appointment_id": "APT-4001",
+      "service": "haircut",
+      "appointment_at": "2026-12-24T11:00",
+      "status": "confirmed",
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.72,
+      "rebook_rate": 0.55,
+      "notes": "regular client, rebooked 6 weeks out"
     },
     {
-      "client_ref": "sample-2",
-      "service": "sample-service",
-      "stylist": "sample-stylist",
-      "slot": "2026-12-23",
-      "rebook_rate": 10,
-      "chair_utilisation": 10,
-      "retail_attach": 10,
-      "notes": "booking review 3 items, watch overlap booking"
+      "appointment_id": "APT-4002",
+      "service": "colour",
+      "appointment_at": "2026-12-24T13:00",
+      "status": "confirmed",
+      "no_show_rate": 0.24,
+      "chair_utilisation": 0.98,
+      "rebook_rate": 0.18,
+      "notes": "patch test missing, double booking with bridal trial"
+    },
+    {
+      "appointment_id": "APT-4003",
+      "service": "facial",
+      "appointment_at": "2026-12-24T15:30",
+      "status": "booked",
+      "no_show_rate": 0.12,
+      "chair_utilisation": 0.4,
+      "rebook_rate": 0.42,
+      "notes": "first visit, reminder sent"
     }
   ],
   "compare_records": [
     {
-      "client_ref": "sample-client_ref",
-      "service": "sample-service",
-      "stylist": "sample-stylist",
-      "slot": "2026-12-23",
-      "rebook_rate": 10,
-      "chair_utilisation": 10,
-      "retail_attach": 10,
-      "notes": "booking review 3 items, watch overlap booking"
+      "appointment_id": "APT-4001",
+      "service": "haircut",
+      "appointment_at": "2026-12-24T11:00",
+      "status": "booked",
+      "no_show_rate": 0.04,
+      "chair_utilisation": 0.7,
+      "rebook_rate": 0.52
+    },
+    {
+      "appointment_id": "APT-4004",
+      "service": "massage",
+      "appointment_at": "2026-12-24T17:00",
+      "status": "confirmed",
+      "no_show_rate": 0.02,
+      "chair_utilisation": 0.65,
+      "rebook_rate": 0.6
     }
   ]
 }
